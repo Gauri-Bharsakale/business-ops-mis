@@ -1,0 +1,6 @@
+{
+  "name": "NexaBusiness Analytics — MIS Dashboard",
+  "description": "Enterprise Business Operations & Analytics Management Information System (MIS) covering Sales, HR, Inventory, Reporting, and Data Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
